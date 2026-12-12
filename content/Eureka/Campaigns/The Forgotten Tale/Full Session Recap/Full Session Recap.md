@@ -13,6 +13,9 @@ These are AI generated recaps using the sessions recordings.
 - [[Episode 25 The Escape and the Declaration of War]]
 - [[Episode 26 The Archives Fall]]
 - [[Episode 27 The Frozen Dragon]]
+- [[Episode 28 The Shattered Storm Awakens]]
+- [[Episode 29 The Shattered Storm's Snooze Button]]
+- [[Session 30 The Portrait and the Puddle]]
 
 %% End Waypoint %%
 
