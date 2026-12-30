@@ -1,0 +1,72 @@
+# Saved Theme Presets for The Derpy DM's Guide
+#
+# How to switch themes:
+# 1. Copy the desired `theme:` block below into `quartz.config.default.yaml`
+#    under `configuration:`.
+# 2. In `quartz/styles/custom.scss`, switch the `@use "./themes/<name>.scss";`
+#    line to match (`default.scss` or `new-years.scss`).
+
+themes:
+  # ---------------------------------------------------------------------------
+  # Original Theme: Dark Tavern / Parchment (`quartz/styles/themes/default.scss`)
+  # ---------------------------------------------------------------------------
+  default:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Cinzel
+      body: Crimson Text
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#1a1614"
+        lightgray: "#38302b"
+        gray: "#8c7b70"
+        darkgray: "#d4c4b7"
+        dark: "#f2e8da"
+        secondary: "#c43a31"
+        tertiary: "#e09f3e"
+        highlight: "rgba(196, 58, 49, 0.15)"
+        textHighlight: "#b3aa0288"
+      darkMode:
+        light: "#1a1614"
+        lightgray: "#38302b"
+        gray: "#8c7b70"
+        darkgray: "#d4c4b7"
+        dark: "#f2e8da"
+        secondary: "#c43a31"
+        tertiary: "#e09f3e"
+        highlight: "rgba(196, 58, 49, 0.15)"
+        textHighlight: "#b3aa0288"
+
+  # ---------------------------------------------------------------------------
+  # Seasonal Theme: Midnight Gala New Year's (`quartz/styles/themes/new-years.scss`)
+  # ---------------------------------------------------------------------------
+  new-years:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Cinzel
+      body: Crimson Text
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#0b1021"
+        lightgray: "#1f2a48"
+        gray: "#7d8bb0"
+        darkgray: "#e2e6f0"
+        dark: "#fff7dc"
+        secondary: "#e5b84b"
+        tertiary: "#8ecae6"
+        highlight: "rgba(229, 184, 75, 0.14)"
+        textHighlight: "rgba(229, 184, 75, 0.35)"
+      darkMode:
+        light: "#0b1021"
+        lightgray: "#1f2a48"
+        gray: "#7d8bb0"
+        darkgray: "#e2e6f0"
+        dark: "#fff7dc"
+        secondary: "#e5b84b"
+        tertiary: "#8ecae6"
+        highlight: "rgba(229, 184, 75, 0.14)"
+        textHighlight: "rgba(229, 184, 75, 0.35)"

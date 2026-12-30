@@ -1,0 +1,76 @@
+/*
+ * Default Theme — "Dark Tavern / Parchment" (Original)
+ * Pair with the `default` color preset in quartz/styles/themes/presets.yaml
+ */
+
+/* Background Texture */
+body {
+  background-color: var(--light);
+  background-image:
+    radial-gradient(circle at center, transparent 0%, #110d0a 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.08'/%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+
+/* Stylized Horizontal Rule */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--secondary), transparent);
+  margin: 2.5rem 0;
+  opacity: 0.7;
+}
+
+/* Add an inner shadow/border to the main article to look like a bound page */
+.page .center,
+.popover-inner {
+  padding: 2.5rem;
+  box-sizing: border-box;
+  border-radius: 6px;
+  box-shadow:
+    inset 0 0 30px rgba(0, 0, 0, 0.4),
+    0 4px 15px rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--lightgray);
+  background-color: rgba(26, 22, 20, 0.6);
+  backdrop-filter: blur(3px);
+  /* subtle glass effect over the noise */
+}
+
+/* Style tags slightly for the fantasy theme */
+.tag-link {
+  border: 1px solid var(--tertiary);
+  color: var(--tertiary) !important;
+  background-color: transparent !important;
+  border-radius: 4px;
+}
+
+/* D&D Styled Tables */
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  font-family: var(--bodyFont);
+}
+
+.markdown-rendered table th {
+  background-color: var(--secondary);
+  color: var(--light);
+  font-weight: bold;
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 3px solid var(--tertiary);
+}
+
+.markdown-rendered table td {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+.markdown-rendered table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.markdown-rendered table tbody tr:nth-child(odd) {
+  background-color: transparent;
+}
